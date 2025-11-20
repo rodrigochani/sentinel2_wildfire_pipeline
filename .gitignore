@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials
+src/creds.py
+
+# Large data (do not upload to GitHub)
+data/raw/**
+data/proc/**
+*.SAFE
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Large rasters (if you want to upload a small tif, remove it from here)
+data/**/*.tif
