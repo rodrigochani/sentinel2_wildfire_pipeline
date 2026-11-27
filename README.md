@@ -43,5 +43,5 @@ No satellite images or vector data are stored in this repository.
 ## References
 
 - Achanta, R., Shaji, A., Smith, K., Lucchi, A., Fua, P., & Süsstrunk, S. (2012). SLIC superpixels compared to state-of-the-art superpixel methods. *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 34(11), 2274–2282. https://doi.org/10.1109/TPAMI.2012.120
-- Key, C. H., & Benson, N. C. (2006). Landscape assessment (LA): sampling and analysis methods. In *FIREMON: Fire Effects Monitoring and Inventory System* (Gen. Tech. Rep. RMRS-GTR-164-CD, pp. LA-1–LA-55). USDA Forest Service, Rocky Mountain Research Station.
+- Key, C. H., & Benson, N. C. (2006). Landscape assessment (LA): sampling and analysis methods. In *FIREMON: Fire Effects Monitoring and Inventory System* (Gen. Tech. Rep. RMRS-GTR-164-CD). USDA Forest Service, Rocky Mountain Research Station.
 - Pedregosa, F., et al. (2011). Scikit-learn: machine learning in Python. *Journal of Machine Learning Research*, 12, 2825–2830.
